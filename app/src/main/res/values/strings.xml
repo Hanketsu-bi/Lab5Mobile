@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lab5Mobile</string>
+    <string name="search_airport_hint">Введите код или название аэропорта</string>
+    <string name="favorites_title">Избранные рейсы</string>
+    <string name="flights_title">Найденные рейсы</string>
+    <string name="favorite_button">В избранное</string>
+    <string name="remove_button">Удалить</string>
+</resources>
